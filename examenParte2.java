@@ -40,6 +40,19 @@ public class examenParte2 {
 
             System.out.println("El área del círculo es: " + area);
         }
+        
+        if (opcion == 3) {
+            // Opción 3: área de un cono
+            System.out.print("Introduce el radio del cono: ");
+            double radio = sc.nextDouble();
+
+            System.out.print("Introduce la generatriz del cono: ");
+            double generatriz = sc.nextDouble();
+
+            double area = Math.PI * radio * (radio + generatriz);
+
+            System.out.println("El área del cono es: " + area);
+        }
 
 	}
 
