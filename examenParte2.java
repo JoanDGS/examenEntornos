@@ -76,6 +76,12 @@ public class examenParte2 {
 
             System.out.println("El volumen de la esfera es: " + volumen);
         }
+		
+		if (opcion == 6) {
+            System.out.println("Saliendo del programa...");
+        }
+		
+		sc.close();
 
 	}
 
