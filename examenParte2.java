@@ -1,9 +1,35 @@
 package ordenarNumeros;
 
+import java.util.Scanner;
+
 public class examenParte2 {
 
 	public static void main(String[] args) {
-		// TODO Auto-generated method stub
+		
+		Scanner sc = new Scanner(System.in);
+
+        // Mostrar menú
+        System.out.println("===== MENÚ DE OPCIONES =====");
+        System.out.println("1. Área de un triángulo");
+        System.out.println("2. Área de un círculo");
+        System.out.println("3. Área de un cono");
+        System.out.println("4. Área de un cilindro");
+        System.out.print("Elige una opción (1-4): ");
+
+        int opcion = sc.nextInt();
+        
+        if (opcion == 1) {
+            // Opción 1: área de un triángulo
+            System.out.print("Introduce la base: ");
+            double base = sc.nextDouble();
+
+            System.out.print("Introduce la altura: ");
+            double altura = sc.nextDouble();
+
+            double area = (base * altura) / 2;
+
+            System.out.println("El área del triángulo es: " + area);
+        }
 
 	}
 
