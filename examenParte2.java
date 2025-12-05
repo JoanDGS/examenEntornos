@@ -30,6 +30,16 @@ public class examenParte2 {
 
             System.out.println("El área del triángulo es: " + area);
         }
+        
+        if (opcion == 2) {
+            // Opción 2: área de un círculo
+            System.out.print("Introduce el radio: ");
+            double radio = sc.nextDouble();
+
+            double area = Math.PI * radio * radio;
+
+            System.out.println("El área del círculo es: " + area);
+        }
 
 	}
 
