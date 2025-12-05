@@ -53,6 +53,18 @@ public class examenParte2 {
 
             System.out.println("El área del cono es: " + area);
         }
+        
+        if (opcion == 4) {
+            System.out.print("Introduce el radio del cilindro: ");
+            double radio = sc.nextDouble();
+
+            System.out.print("Introduce la altura del cilindro: ");
+            double altura = sc.nextDouble();
+
+            double area = 2 * Math.PI * radio * (radio + altura);
+
+            System.out.println("El área del cilindro es: " + area);
+        }
 
 	}
 
